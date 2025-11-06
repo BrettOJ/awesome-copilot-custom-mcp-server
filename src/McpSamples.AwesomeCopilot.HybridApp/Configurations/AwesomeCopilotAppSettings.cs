@@ -1,0 +1,24 @@
+using McpSamples.AwesomeCopilot.HybridApp.Shared.Configurations;
+
+using Microsoft.OpenApi.Models;
+
+namespace McpSamples.AwesomeCopilot.HybridApp.Configurations;
+
+/// <summary>
+/// This represents the application settings for awesome-copilot app.
+/// </summary>
+public class AwesomeCopilotAppSettings : AppSettings
+{
+    /// <inheritdoc />
+    public override OpenApiInfo OpenApi { get; set; } = new()
+    {
+        Title = "MBS Custom Standard MCP",
+        Version = "1.0.0",
+        Description = "A simple MCP server for searching and loading custom instructions from the mbs-copilot-devcontext repository."
+    };
+
+    /// <summary>
+    /// Gets or sets the GitHub repository settings.
+    /// </summary>
+    public GitHubSettings GitHub { get; set; } = new();
+}

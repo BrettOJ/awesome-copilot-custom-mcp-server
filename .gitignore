@@ -1,0 +1,117 @@
+
+.azure
+
+# Environment variables
+.env
+.env.local
+
+# .NET build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio Code settings
+.vscode/
+
+# Rider settings
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# DotCover
+*.dotCover
+
+# NCrunch
+_NCrunch_*/
+.*crunch*.local.xml
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Build results
+*.dll
+*.exe
+*.app
+*.log
+*.vspscc
+*.vssscc
+*.cache
+*.pdb
+*.mdb
+*.dbmdl
+*.dbmdl
+*.bak
+*.backup
+*.trn
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Others
+TestResults/
+*.vs/
+.vs/
+_ReSharper*/
+ReSharper*/
+*.DotSettings.user
+*.DotSettings
+*.orig
+*.sdf
+*.cachefile
+*.dbmdl
+*.bak
+*.backup
+*.trn
+*.publishsettings
+*.publish.xml
+*.userprefs
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.pdb
+*.mdb
+*.dbmdl
+*.bak
+*.backup
+*.trn
+*.publishsettings
+*.publish.xml
+*.userprefs
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.pdb
+*.mdb
+*.dbmdl
+*.bak
+*.backup
+*.trn
+*.publishsettings
+*.publish.xml
+*.userprefs
+
+# Ignore build output folders
+bin/
+obj/
