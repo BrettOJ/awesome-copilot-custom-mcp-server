@@ -16,7 +16,8 @@ obj/
 *.sln.docstates
 
 # Visual Studio Code settings
-.vscode/
+.vscode/*
+!.vscode/mcp.*
 
 # Rider settings
 .idea/
